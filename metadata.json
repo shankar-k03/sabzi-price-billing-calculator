@@ -1,0 +1,6 @@
+{
+  "name": "Vegetable Price Calculator",
+  "description": "Calculate vegetable prices by weight in grams or kg, generate detailed bills, and perform reverse budget calculations with instant ₹ pricing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
